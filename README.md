@@ -1,8 +1,12 @@
 # YouTube Motion Tracking - Halloween Edition 🎃👻
 
-![Teaser](assets/teaser.gif)
-
 **YouTube Motion Tracking - Halloween Edition** is a Chrome AI extension that transforms YouTube into a spooky Halloween experience with real-time pose detection, 38 animated effects, horror video filters, and complete UI theming!
+
+## 🎬 Demo Video
+
+[![Watch the Demo](https://img.youtube.com/vi/G0iNlXyQkEk/maxresdefault.jpg)](https://www.youtube.com/watch?v=G0iNlXyQkEk)
+
+▶️ **[Watch the full demo on YouTube](https://www.youtube.com/watch?v=G0iNlXyQkEk)**
 
 ## ✨ Key Features
 
